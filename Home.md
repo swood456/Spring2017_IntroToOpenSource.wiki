@@ -1,4 +1,4 @@
-# Problem being solved:
+# Problem being solved
 Application to allow user to personally track their ratings and preferences for things like meals at restaurants, recipes, guides, software, games, etc.
 
 # Existing Software
